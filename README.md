@@ -13,18 +13,18 @@ The nRF52840 was chosen because it integrates a 2.4 GHz radio, a 64 MHz Arm Cort
 
 ## BOM
 
-| U1 | MCU | nRF52840-QIAA-R | Microcontroller principal (BLE, control sistem) | https://jlcpcb.com/partdetail/NordicSemicon-NRF52840_QIAAR/C190794 | https://www.nordicsemi.com/Products/nRF52840 |
-| U3 | Fuel Gauge | MAX17048G+T10 | Monitorizare baterie (I2C) | https://jlcpcb.com/partdetail/MaximIntegrated-MAX17048GT10/C2682616 | https://www.analog.com/en/products/max17048.html |
-| Y1 | Crystal HF | NX2016SA-32MHZ | Cristal 32 MHz pentru RF | https://jlcpcb.com/partdetail/NDK-NX2016SA_32MHZ_STD_CZS5/C843260 | https://www.ndk.com/en/products/crystal/ |
-| Y2 | Crystal LF | ABS07-32.768KHZ | Cristal low-power 32.768 kHz | https://jlcpcb.com/partdetail/AbraconLLC-ABS07_32_768KHZ_7T/C276424 | https://abracon.com/CrystalOscillators/ABS07.pdf |
-| ANT1 | Antenna | 2450AT18B100E | Antenă 2.4 GHz BLE | https://jlcpcb.com/partdetail/JohansonDielectrics-2450AT18D0100E/C2917718 | https://www.johansontechnology.com |
-| J1 | E-Paper Connector | 503480-2400 | Conector FPC pentru display e-paper | https://www.mouser.com/ProductDetail/Molex/503480-2400 | https://www.molex.com |
-| Ux | Charger IC | BQ25180YBGR | Încărcare baterie LiPo | https://jlcpcb.com/partdetail/TexasInstruments-BQ25180YBGR/C2888247 | https://www.ti.com/product/BQ25180 |
-| Ux | DC/DC | RT6160AWSC | Conversie tensiune la 3.3V | https://jlcpcb.com/partdetail/Richtek-RT6160AWSC/C2962275 | https://www.richtek.com |
-| Ux | IMU | BMA423 | Accelerometru (I2C) | https://jlcpcb.com/partdetail/Bosch-BMA423/C92490 | https://www.bosch-sensortec.com |
-| Ux | Haptic Driver | DRV2605L | Driver vibrații | https://jlcpcb.com/partdetail/TexasInstruments-DRV2605L/C910544 | https://www.ti.com/product/DRV2605L |
-| J2 | Debug | TC2030-IDC | Conector SWD debug | https://jlcpcb.com/partdetail/TagConnect-TC2030IDCNL/C132828 | https://www.tag-connect.com |
-| D3 | ESD Protection | USBLC6-2SC6 | Protecție USB | https://jlcpcb.com/partdetail/STMicroelectronics-USBLC62SC6/C7519 | https://www.st.com |
+| U1 | MCU | nRF52840-QIAA-R | Microcontroller principal (BLE, control sistem) | https://jlcpcb.com/partdetail/NordicSemicon-NRF52840_QIAAR/C190794 | https://www.nordicsemi.com/Products/nRF52840 |  
+| U3 | Fuel Gauge | MAX17048G+T10 | Monitorizare baterie (I2C) | https://jlcpcb.com/partdetail/MaximIntegrated-MAX17048GT10/C2682616 | https://www.analog.com/en/products/max17048.html |  
+| Y1 | Crystal HF | NX2016SA-32MHZ | Cristal 32 MHz pentru RF | https://jlcpcb.com/partdetail/NDK-NX2016SA_32MHZ_STD_CZS5/C843260 | https://www.ndk.com/en/products/crystal/ |  
+| Y2 | Crystal LF | ABS07-32.768KHZ | Cristal low-power 32.768 kHz | https://jlcpcb.com/partdetail/AbraconLLC-ABS07_32_768KHZ_7T/C276424 | https://abracon.com/CrystalOscillators/ABS07.pdf |  
+| ANT1 | Antenna | 2450AT18B100E | Antenă 2.4 GHz BLE | https://jlcpcb.com/partdetail/JohansonDielectrics-2450AT18D0100E/C2917718 | https://www.johansontechnology.com |  
+| J1 | E-Paper Connector | 503480-2400 | Conector FPC pentru display e-paper | https://www.mouser.com/ProductDetail/Molex/503480-2400 | https://www.molex.com |  
+| Ux | Charger IC | BQ25180YBGR | Încărcare baterie LiPo | https://jlcpcb.com/partdetail/TexasInstruments-BQ25180YBGR/C2888247 | https://www.ti.com/product/BQ25180 |  
+| Ux | DC/DC | RT6160AWSC | Conversie tensiune la 3.3V | https://jlcpcb.com/partdetail/Richtek-RT6160AWSC/C2962275 | https://www.richtek.com |  
+| Ux | IMU | BMA423 | Accelerometru (I2C) | https://jlcpcb.com/partdetail/Bosch-BMA423/C92490 | https://www.bosch-sensortec.com |  
+| Ux | Haptic Driver | DRV2605L | Driver vibrații | https://jlcpcb.com/partdetail/TexasInstruments-DRV2605L/C910544 | https://www.ti.com/product/DRV2605L |  
+| J2 | Debug | TC2030-IDC | Conector SWD debug | https://jlcpcb.com/partdetail/TagConnect-TC2030IDCNL/C132828 | https://www.tag-connect.com |  
+| D3 | ESD Protection | USBLC6-2SC6 | Protecție USB | https://jlcpcb.com/partdetail/STMicroelectronics-USBLC62SC6/C7519 | https://www.st.com |  
 
 ## Hardware functionality
 1. Main controller
@@ -49,47 +49,47 @@ Battery state-of-charge estimation is handled by the MAX17048. This IC communica
 
 ## nRF52840 Pin Mapping
 
-| XL1 (P0.00/XL1) | HF crystal | Cristal 32 MHz | Sursă de ceas de mare frecvență pentru funcționarea RF |
-| XL2 (P0.01/XL2) | HF crystal | Cristal 32 MHz | Sursă de ceas de mare frecvență pentru funcționarea RF |
-| P0.26 | GPIO | GPIO / liber | Pin general disponibil în design |
-| P0.27 | GPIO | GPIO / liber | Pin general disponibil în design |
-| P0.04 / AIN2 | GPIO | GPIO / liber | Pin general disponibil în design |
-| P0.05 / AIN3 | `EPD_CS` | E-paper display | Chip Select pentru interfața SPI a display-ului |
-| P0.06 | `SDA` | Magistrală I2C | Linie de date I2C partajată între periferice |
-| P0.07 | `SCL` | Magistrală I2C | Linie de ceas I2C partajată între periferice |
-| P0.08 | `IMU_INT1` | IMU | Linie de întrerupere de la senzorul IMU |
-| P1.08 | `IMU_INT2` | IMU | A doua linie de întrerupere de la IMU |
-| P1.09 | GPIO | GPIO / liber | Pin general disponibil în design |
-| P0.11 | `PMIC_INT` | Power management / charger | Linie de întrerupere de la circuitul de power management |
-| P0.12 | `HAPTIC_EN` | Haptic driver | Semnal de activare pentru driverul haptic |
-| P0.09 / NFC1 | `ALERT` | MAX17048 Fuel Gauge | Semnal de alertă de la monitorul bateriei |
-| P1.07 | GPIO | GPIO / liber | Pin general disponibil în design |
-| P1.06 | GPIO | GPIO / liber | Pin general disponibil în design |
-| P1.05 | GPIO | GPIO / liber | Pin general disponibil în design |
-| P1.04 | GPIO | GPIO / liber | Pin general disponibil în design |
-| P1.03 | GPIO | GPIO / liber | Pin general disponibil în design |
-| P1.02 | GPIO | GPIO / liber | Pin general disponibil în design |
-| P1.01 | GPIO | GPIO / liber | Pin general disponibil în design |
-| SWDIO | `SWDIO` | Debug / programare | Linie de date pentru interfața SWD |
-| SWDCLK | `SWDCLK` | Debug / programare | Linie de ceas pentru interfața SWD |
-| VBUS | `VBUS` | USB-C | Detectarea / alimentarea din USB |
-| D- | `D-` | USB-C | Linie USB 2.0 |
-| D+ | `D+` | USB-C | Linie USB 2.0 |
-| P0.13 | `EPD_DC` | E-paper display | Selectare Data / Command pentru display |
-| P0.14 | `EPD_RST` | E-paper display | Reset hardware pentru display |
-| P0.15 | `EPD_BUSY` | E-paper display | Semnal Busy de la display către MCU |
-| P0.18 / nRESET | `RESET` | Sistem | Reset hardware al microcontrollerului |
-| P0.19 | GPIO | GPIO / liber | Pin general disponibil în design |
-| P0.20 | GPIO | GPIO / liber | Pin general disponibil în design |
-| P0.21 | GPIO | GPIO / liber | Pin general disponibil în design |
-| P0.22 | GPIO | GPIO / liber | Pin general disponibil în design |
-| P0.23 | GPIO | GPIO / liber | Pin general disponibil în design |
-| P0.24 | GPIO | GPIO / liber | Pin general disponibil în design |
-| P0.25 | GPIO | GPIO / liber | Pin general disponibil în design |
-| P1.00 | `SWO` | Debug | Serial Wire Output pentru debug avansat |
-| ANT | RF path | Antenă 2.4 GHz | Ieșire RF către rețeaua de matching și antenă |
-| XC1 | LF crystal | Cristal 32.768 kHz | Ceas low-frequency pentru funcționare low-power |
-| XC2 | LF crystal | Cristal 32.768 kHz | Ceas low-frequency pentru funcționare low-power |
+| XL1 (P0.00/XL1) | HF crystal | Cristal 32 MHz | Sursă de ceas de mare frecvență pentru funcționarea RF |  
+| XL2 (P0.01/XL2) | HF crystal | Cristal 32 MHz | Sursă de ceas de mare frecvență pentru funcționarea RF |  
+| P0.26 | GPIO | GPIO / liber | Pin general disponibil în design |  
+| P0.27 | GPIO | GPIO / liber | Pin general disponibil în design |  
+| P0.04 / AIN2 | GPIO | GPIO / liber | Pin general disponibil în design |  
+| P0.05 / AIN3 | `EPD_CS` | E-paper display | Chip Select pentru interfața SPI a display-ului |  
+| P0.06 | `SDA` | Magistrală I2C | Linie de date I2C partajată între periferice |  
+| P0.07 | `SCL` | Magistrală I2C | Linie de ceas I2C partajată între periferice |  
+| P0.08 | `IMU_INT1` | IMU | Linie de întrerupere de la senzorul IMU |  
+| P1.08 | `IMU_INT2` | IMU | A doua linie de întrerupere de la IMU |  
+| P1.09 | GPIO | GPIO / liber | Pin general disponibil în design |  
+| P0.11 | `PMIC_INT` | Power management / charger | Linie de întrerupere de la circuitul de power management |  
+| P0.12 | `HAPTIC_EN` | Haptic driver | Semnal de activare pentru driverul haptic |  
+| P0.09 / NFC1 | `ALERT` | MAX17048 Fuel Gauge | Semnal de alertă de la monitorul bateriei |  
+| P1.07 | GPIO | GPIO / liber | Pin general disponibil în design |  
+| P1.06 | GPIO | GPIO / liber | Pin general disponibil în design |  
+| P1.05 | GPIO | GPIO / liber | Pin general disponibil în design |  
+| P1.04 | GPIO | GPIO / liber | Pin general disponibil în design |  
+| P1.03 | GPIO | GPIO / liber | Pin general disponibil în design |  
+| P1.02 | GPIO | GPIO / liber | Pin general disponibil în design |  
+| P1.01 | GPIO | GPIO / liber | Pin general disponibil în design |  
+| SWDIO | `SWDIO` | Debug / programare | Linie de date pentru interfața SWD |  
+| SWDCLK | `SWDCLK` | Debug / programare | Linie de ceas pentru interfața SWD |  
+| VBUS | `VBUS` | USB-C | Detectarea / alimentarea din USB |  
+| D- | `D-` | USB-C | Linie USB 2.0 |  
+| D+ | `D+` | USB-C | Linie USB 2.0 |  
+| P0.13 | `EPD_DC` | E-paper display | Selectare Data / Command pentru display |  
+| P0.14 | `EPD_RST` | E-paper display | Reset hardware pentru display |  
+| P0.15 | `EPD_BUSY` | E-paper display | Semnal Busy de la display către MCU |  
+| P0.18 / nRESET | `RESET` | Sistem | Reset hardware al microcontrollerului |  
+| P0.19 | GPIO | GPIO / liber | Pin general disponibil în design |  
+| P0.20 | GPIO | GPIO / liber | Pin general disponibil în design |  
+| P0.21 | GPIO | GPIO / liber | Pin general disponibil în design |  
+| P0.22 | GPIO | GPIO / liber | Pin general disponibil în design |  
+| P0.23 | GPIO | GPIO / liber | Pin general disponibil în design |  
+| P0.24 | GPIO | GPIO / liber | Pin general disponibil în design |  
+| P0.25 | GPIO | GPIO / liber | Pin general disponibil în design |  
+| P1.00 | `SWO` | Debug | Serial Wire Output pentru debug avansat |  
+| ANT | RF path | Antenă 2.4 GHz | Ieșire RF către rețeaua de matching și antenă |  
+| XC1 | LF crystal | Cristal 32.768 kHz | Ceas low-frequency pentru funcționare low-power |  
+| XC2 | LF crystal | Cristal 32.768 kHz | Ceas low-frequency pentru funcționare low-power |  
 
 
 
